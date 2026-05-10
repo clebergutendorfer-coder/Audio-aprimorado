@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-aprimorado"
+version = "0.1.0"
+description = "Aplicativo desktop para aprimorar voz em arquivos WAV com tratamento inspirado no Adobe Podcast."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Audio Aprimorado" }]
+keywords = ["audio", "podcast", "voice", "desktop", "noise-reduction"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: X11 Applications",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Editors",
+]
+
+[project.scripts]
+audio-aprimorado = "audio_aprimorado.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
